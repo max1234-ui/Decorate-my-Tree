@@ -1,15 +1,22 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none;
+}
+
 body {
-    background: #e12a;
+    background: #123456;
     color: white;
     text-align: center;
     font-family: cursive;
     font-size: min(18px);
     padding: 16px;
     min-height: 100vh;
-}
-
-* {
-    box-sizing: border-box;
+    margin: 0;
 }
 
 #tree {
